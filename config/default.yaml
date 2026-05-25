@@ -1,0 +1,4 @@
+model: transformer
+dataset: dummy
+epochs: 20
+learning_rate: 0.01

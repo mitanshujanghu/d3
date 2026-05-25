@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/cmake_install.cmake",
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/autodiff/cmake_install.cmake",
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/tensor/cmake_install.cmake",
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/layers/cmake_install.cmake",
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/serialization/cmake_install.cmake",
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/trainer/cmake_install.cmake",
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/engine/cmake_install.cmake",
+		"/Users/mitanshujanghu/c++/project/cpp-project/build-deploy-check/automl/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

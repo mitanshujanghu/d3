@@ -1,0 +1,2 @@
+/usr/bin/ar qc libengine.a CMakeFiles/engine.dir/engine.cpp.o CMakeFiles/engine.dir/device.cpp.o CMakeFiles/engine.dir/ann_model.cpp.o CMakeFiles/engine.dir/cnn_model.cpp.o CMakeFiles/engine.dir/sequential.cpp.o CMakeFiles/engine.dir/auto_model.cpp.o
+/usr/bin/ranlib libengine.a

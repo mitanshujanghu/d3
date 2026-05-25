@@ -1,0 +1,2 @@
+/usr/bin/ar qc libautodiff.a CMakeFiles/autodiff.dir/node.cpp.o
+/usr/bin/ranlib libautodiff.a

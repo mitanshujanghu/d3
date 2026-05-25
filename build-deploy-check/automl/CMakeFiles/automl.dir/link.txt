@@ -1,0 +1,2 @@
+/usr/bin/ar qc libautoml.a CMakeFiles/automl.dir/data_analyzer.cpp.o CMakeFiles/automl.dir/model_selector.cpp.o CMakeFiles/automl.dir/training_selector.cpp.o
+/usr/bin/ranlib libautoml.a

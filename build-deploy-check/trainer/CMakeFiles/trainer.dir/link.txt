@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtrainer.a CMakeFiles/trainer.dir/loss.cpp.o CMakeFiles/trainer.dir/optimizer.cpp.o CMakeFiles/trainer.dir/trainer.cpp.o
+/usr/bin/ranlib libtrainer.a

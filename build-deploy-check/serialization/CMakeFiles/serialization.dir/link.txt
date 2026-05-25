@@ -1,0 +1,2 @@
+/usr/bin/ar qc libserialization.a CMakeFiles/serialization.dir/serializer.cpp.o
+/usr/bin/ranlib libserialization.a

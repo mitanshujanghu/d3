@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/layers.dir/batchnorm.cpp.o"
+  "CMakeFiles/layers.dir/batchnorm.cpp.o.d"
+  "CMakeFiles/layers.dir/conv2d.cpp.o"
+  "CMakeFiles/layers.dir/conv2d.cpp.o.d"
+  "CMakeFiles/layers.dir/dense.cpp.o"
+  "CMakeFiles/layers.dir/dense.cpp.o.d"
+  "CMakeFiles/layers.dir/dense_relu.cpp.o"
+  "CMakeFiles/layers.dir/dense_relu.cpp.o.d"
+  "CMakeFiles/layers.dir/dropout.cpp.o"
+  "CMakeFiles/layers.dir/dropout.cpp.o.d"
+  "CMakeFiles/layers.dir/embedding.cpp.o"
+  "CMakeFiles/layers.dir/embedding.cpp.o.d"
+  "CMakeFiles/layers.dir/flatten.cpp.o"
+  "CMakeFiles/layers.dir/flatten.cpp.o.d"
+  "CMakeFiles/layers.dir/gru.cpp.o"
+  "CMakeFiles/layers.dir/gru.cpp.o.d"
+  "CMakeFiles/layers.dir/layer_norm.cpp.o"
+  "CMakeFiles/layers.dir/layer_norm.cpp.o.d"
+  "CMakeFiles/layers.dir/lstm.cpp.o"
+  "CMakeFiles/layers.dir/lstm.cpp.o.d"
+  "CMakeFiles/layers.dir/maxpool2d.cpp.o"
+  "CMakeFiles/layers.dir/maxpool2d.cpp.o.d"
+  "CMakeFiles/layers.dir/multihead_attention.cpp.o"
+  "CMakeFiles/layers.dir/multihead_attention.cpp.o.d"
+  "CMakeFiles/layers.dir/positional_encoding.cpp.o"
+  "CMakeFiles/layers.dir/positional_encoding.cpp.o.d"
+  "CMakeFiles/layers.dir/relu.cpp.o"
+  "CMakeFiles/layers.dir/relu.cpp.o.d"
+  "CMakeFiles/layers.dir/rnn.cpp.o"
+  "CMakeFiles/layers.dir/rnn.cpp.o.d"
+  "CMakeFiles/layers.dir/sigmoid.cpp.o"
+  "CMakeFiles/layers.dir/sigmoid.cpp.o.d"
+  "CMakeFiles/layers.dir/transformer_block.cpp.o"
+  "CMakeFiles/layers.dir/transformer_block.cpp.o.d"
+  "liblayers.a"
+  "liblayers.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/layers.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
